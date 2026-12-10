@@ -43,7 +43,7 @@ Chỉ tải video bạn có quyền lưu. Kovu không liên kết với Meta hay
 
 ### Liên hệ
 
-Hỏi đáp, góp ý: [Issues](https://github.com/BuiKent/Kovu-Releases/issues).
+Hỏi đáp, góp ý: `superkent.bui@gmail.com`.
 
 ## English
 
@@ -84,4 +84,4 @@ Only save videos you have the right to keep. Kovu is not affiliated with Meta or
 
 ### Contact
 
-Questions and feedback: [Issues](https://github.com/BuiKent/Kovu-Releases/issues).
+Questions and feedback: `superkent.bui@gmail.com`.
