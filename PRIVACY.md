@@ -1,93 +1,91 @@
 # Quyền riêng tư / Privacy
 
-Cập nhật 11/12/2026 · Updated 11 Dec 2026
+Cập nhật 12/12/2026 · Updated 12 Dec 2026
 
 [Tiếng Việt](#tiếng-việt) · [English](#english)
 
 ## Tiếng Việt
 
-Kovu không có máy chủ riêng, không có tài khoản, không quảng cáo, không thu thập số liệu sử dụng hay báo lỗi tự động.
+Kovu không có máy chủ riêng, không cần tài khoản, không có quảng cáo. App không thu thập dữ liệu sử dụng và không tự gửi báo lỗi.
 
-### Dữ liệu nằm ở đâu
+### Dữ liệu của bạn
 
-- Video, ảnh bìa, danh mục, lịch sử Đã xem, vị trí đang xem, cài đặt: chỉ lưu trong máy.
-- Gỡ app là xóa hết những thứ trên, trừ bản sao bạn đã lưu vào Thư viện ảnh.
-- Đăng nhập Facebook ở tab Facebook: cookie nằm trong trình duyệt của app, chỉ dùng để tải video bạn được xem. App không thấy và không lưu mật khẩu.
-- Bộ nhớ tạm (clipboard): chỉ đọc trong máy để gợi ý tải link Facebook, YouTube; tắt được ở Cài đặt.
+- Video, ảnh bìa, danh mục, lịch sử xem, chỗ đang xem dở và cài đặt chỉ lưu trên máy này.
+- Gỡ app là mất hết dữ liệu trên. Video đã lưu vào Thư viện ảnh vẫn còn.
+- Đăng nhập ở tab Facebook: phiên đăng nhập nằm trong trình duyệt của app, chỉ dùng để tải video bạn xem được. Kovu không thấy và không lưu mật khẩu.
+- Link vừa sao chép: app chỉ đọc trên máy để gợi ý tải link Facebook, YouTube. Tắt được trong Cài đặt.
 
-### App kết nối tới đâu
+### Kovu kết nối tới đâu
 
-- Facebook và máy chủ video của Facebook: khi bạn tải, xem bình luận hoặc dùng tab Facebook.
-- YouTube và máy chủ video của Google: chỉ khi bạn tải một link YouTube (bản Android).
-- GitHub (`api.github.com`): kiểm bản mới của bộ tải yt-dlp (`yt-dlp/yt-dlp/releases/latest`) và bản mới của Kovu (`BuiKent/Kovu-Releases/releases/latest`), tối đa mỗi ngày một lần (bản Android; tắt được trong Cài đặt).
-- GitHub (`github.com`, `release-assets.githubusercontent.com`): tải tệp cài Kovu mới, chỉ khi bạn bấm Cập nhật (bản Android).
-- Không gửi dữ liệu cá nhân, danh sách video hay vị trí xem cho ai.
+- Facebook: khi bạn tải video Facebook, xem bình luận hoặc dùng tab Facebook.
+- YouTube (Google): chỉ khi bạn tải link YouTube (bản Android).
+- GitHub: kiểm bản mới của Kovu (`BuiKent/Kovu-Releases`) và bộ tải yt-dlp (`yt-dlp/yt-dlp`) qua `api.github.com`, tối đa mỗi ngày một lần (tắt được trong Cài đặt); tải bản cài Kovu mới từ `github.com` và `release-assets.githubusercontent.com` khi bạn bấm Cập nhật (bản Android).
+- Kovu không gửi thông tin cá nhân, danh sách video hay lịch sử xem cho ai.
 
 ### Quyền ứng dụng (Android)
 
-| Quyền | Dùng để |
-|---|---|
-| `INTERNET` | Tải video, mở trang Facebook, cập nhật bộ tải |
-| `ACCESS_NETWORK_STATE` | Biết đang dùng Wi-Fi hay 4G/5G (chỉ tải bằng Wi-Fi) |
-| `POST_NOTIFICATIONS` | Thông báo tiến độ tải và trình phát; hỏi khi cần |
-| `SYSTEM_ALERT_WINDOW` | Bong bóng tải và khung phát nổi; chỉ khi bạn tự bật |
-| `FOREGROUND_SERVICE`, `FOREGROUND_SERVICE_DATA_SYNC` | Tải tiếp khi bạn rời app |
-| `FOREGROUND_SERVICE_MEDIA_PLAYBACK` | Phát khi khóa màn hình, khung phát nổi |
-| `FOREGROUND_SERVICE_SPECIAL_USE` | Giữ bong bóng tải trên màn hình |
-| `WAKE_LOCK` | Màn hình sáng khi đang phát; máy không ngủ khi đang tải |
-| `REQUEST_INSTALL_PACKAGES` | Mở màn cài bản Kovu mới đã tải; Android vẫn hỏi bạn xác nhận |
-| `DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION` | Quyền nội bộ do Android tạo, để app khác không gửi lệnh vào Kovu |
+| Quyền | Mã Android | Dùng để |
+| --- | --- | --- |
+| Internet | `INTERNET` | Tải video, mở Facebook, kiểm bản mới |
+| Trạng thái mạng | `ACCESS_NETWORK_STATE` | Biết đang dùng Wi-Fi hay 4G/5G, cho chế độ chỉ tải bằng Wi-Fi |
+| Thông báo | `POST_NOTIFICATIONS` | Hiện tiến độ tải và nút phát. Android hỏi lần đầu mở app |
+| Hiển thị trên ứng dụng khác | `SYSTEM_ALERT_WINDOW` | Bong bóng tải và khung phát nổi. Chỉ khi bạn cho phép |
+| Chạy nền | `FOREGROUND_SERVICE`, `FOREGROUND_SERVICE_DATA_SYNC` | Tải tiếp khi bạn rời app |
+| Phát nền | `FOREGROUND_SERVICE_MEDIA_PLAYBACK` | Phát khi khóa màn hình và trong khung phát nổi |
+| Bong bóng tải | `FOREGROUND_SERVICE_SPECIAL_USE` | Giữ bong bóng tải trên màn hình |
+| Giữ máy thức | `WAKE_LOCK` | Màn hình sáng khi đang phát, máy không ngủ giữa lượt tải |
+| Cài bản cập nhật | `REQUEST_INSTALL_PACKAGES` | Mở màn cài bản Kovu mới đã tải. Android vẫn hỏi bạn trước khi cài |
+| Quyền nội bộ | `DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION` | Android tự thêm, để app khác không gửi lệnh vào Kovu |
 
 Kovu không xin quyền danh bạ, vị trí, camera, micro hay toàn bộ bộ nhớ.
 
-### Nội dung bạn tải
+### Video bạn tải
 
 Chỉ tải video bạn có quyền lưu. Kovu không liên kết với Meta, Facebook, Google hay YouTube.
 
 ### Liên hệ
 
-Hỏi đáp, góp ý: `superkent.bui@gmail.com`.
+Góp ý, hỏi đáp: `superkent.bui@gmail.com`
 
 ## English
 
-Kovu has no server of its own, no accounts, no ads, and no analytics or automatic crash reports.
+Kovu has no server of its own, no accounts and no ads. It collects no usage data and sends no crash reports.
 
-### Where your data stays
+### Your data
 
-- Videos, thumbnails, categories, watched history, watch positions, settings: stored only on this phone.
-- Uninstalling deletes all of it, except copies you saved to the gallery.
-- Facebook login on the Facebook tab: cookies stay in the app's browser and are only used to download videos you can view. Kovu never sees or stores your password.
-- Clipboard: read on the phone only, to suggest Facebook and YouTube links; can be turned off in Settings.
+- Videos, thumbnails, categories, watch history, resume points and settings stay on this phone.
+- Uninstalling removes all of it. Videos saved to the gallery stay.
+- Logging in on the Facebook tab: the session stays in the app's browser and is only used to download videos you can view. Kovu never sees or stores your password.
+- Copied links: read on the phone only, to suggest Facebook and YouTube links. You can turn this off in Settings.
 
-### What Kovu connects to
+### Where Kovu connects
 
-- Facebook and its video servers: when you download, open comments or use the Facebook tab.
-- YouTube and Google video servers: only when you download a YouTube link (Android).
-- GitHub (`api.github.com`): checks for yt-dlp (`yt-dlp/yt-dlp/releases/latest`) and Kovu (`BuiKent/Kovu-Releases/releases/latest`) updates, at most once a day (Android; can be turned off in Settings).
-- GitHub (`github.com`, `release-assets.githubusercontent.com`): downloads the new Kovu installer, only when you tap Update (Android).
-- No personal data, video list or watch history is sent anywhere.
+- Facebook: when you download a Facebook video, open comments or use the Facebook tab.
+- YouTube (Google): only when you download a YouTube link (Android).
+- GitHub: checks for Kovu (`BuiKent/Kovu-Releases`) and yt-dlp (`yt-dlp/yt-dlp`) updates through `api.github.com` at most once a day (can be turned off in Settings), and downloads the new Kovu installer from `github.com` and `release-assets.githubusercontent.com` when you tap Update (Android).
+- Kovu sends no personal information, video list or watch history to anyone.
 
 ### App permissions (Android)
 
-| Permission | Used for |
-|---|---|
-| `INTERNET` | Download videos, open Facebook, update the downloader |
-| `ACCESS_NETWORK_STATE` | Tell Wi-Fi from mobile data (Wi-Fi-only downloads) |
-| `POST_NOTIFICATIONS` | Download and player notifications; asked when needed |
-| `SYSTEM_ALERT_WINDOW` | Download bubble and floating player; only if you turn it on |
-| `FOREGROUND_SERVICE`, `FOREGROUND_SERVICE_DATA_SYNC` | Keep downloading after you leave the app |
-| `FOREGROUND_SERVICE_MEDIA_PLAYBACK` | Play when locked and in the floating player |
-| `FOREGROUND_SERVICE_SPECIAL_USE` | Keep the download bubble on screen |
-| `WAKE_LOCK` | Screen on while playing; phone stays awake while downloading |
-| `REQUEST_INSTALL_PACKAGES` | Open the installer for a downloaded Kovu update; Android still asks you to confirm |
-| `DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION` | Internal permission generated by Android so other apps cannot send commands to Kovu |
+| Permission | Android name | Used for |
+| --- | --- | --- |
+| Internet | `INTERNET` | Download videos, open Facebook, check for updates |
+| Network state | `ACCESS_NETWORK_STATE` | Tell Wi-Fi from mobile data, for Wi-Fi-only downloads |
+| Notifications | `POST_NOTIFICATIONS` | Download progress and playback controls. Android asks the first time you open the app |
+| Display over other apps | `SYSTEM_ALERT_WINDOW` | Download bubble and floating player. Only if you allow it |
+| Background work | `FOREGROUND_SERVICE`, `FOREGROUND_SERVICE_DATA_SYNC` | Keep downloading after you leave the app |
+| Background playback | `FOREGROUND_SERVICE_MEDIA_PLAYBACK` | Play when the screen is locked and in the floating player |
+| Download bubble | `FOREGROUND_SERVICE_SPECIAL_USE` | Keep the download bubble on screen |
+| Keep awake | `WAKE_LOCK` | Screen stays on while playing; the phone stays awake during a download |
+| Install updates | `REQUEST_INSTALL_PACKAGES` | Open the installer for a downloaded Kovu update. Android still asks you first |
+| Internal permission | `DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION` | Added by Android so other apps cannot send commands to Kovu |
 
 Kovu does not ask for contacts, location, camera, microphone or full storage access.
 
-### Content you save
+### Videos you save
 
 Only save videos you have the right to keep. Kovu is not affiliated with Meta, Facebook, Google or YouTube.
 
 ### Contact
 
-Questions and feedback: `superkent.bui@gmail.com`.
+Questions and feedback: `superkent.bui@gmail.com`
