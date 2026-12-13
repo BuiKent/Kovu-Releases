@@ -19,7 +19,7 @@ Kovu không có máy chủ riêng, không cần tài khoản, không có quảng
 
 - Facebook: khi bạn tải video Facebook, xem bình luận hoặc dùng tab Facebook.
 - YouTube (Google): chỉ khi bạn tải link YouTube (bản Android).
-- GitHub: kiểm bản mới của Kovu (`BuiKent/Kovu-Releases`) và bộ tải yt-dlp (`yt-dlp/yt-dlp`) qua `api.github.com`, tối đa mỗi ngày một lần (tắt được trong Cài đặt); tải bản cài Kovu mới từ `github.com` và `release-assets.githubusercontent.com` khi bạn bấm Cập nhật (bản Android).
+- GitHub: kiểm bản mới của Kovu (`BuiKent/Kovu-Releases`) qua `api.github.com`, tối đa mỗi ngày một lần (tắt được trong Cài đặt); tải bản cài Kovu mới từ `github.com` và `release-assets.githubusercontent.com` khi bạn bấm Cập nhật (bản Android); tải bộ tải yt-dlp mới (`yt-dlp/yt-dlp`) chỉ khi bạn bấm Cập nhật ở mục yt-dlp.
 - Kovu không gửi thông tin cá nhân, danh sách video hay lịch sử xem cho ai.
 
 ### Quyền ứng dụng (Android)
@@ -62,7 +62,7 @@ Kovu has no server of its own, no accounts and no ads. It collects no usage data
 
 - Facebook: when you download a Facebook video, open comments or use the Facebook tab.
 - YouTube (Google): only when you download a YouTube link (Android).
-- GitHub: checks for Kovu (`BuiKent/Kovu-Releases`) and yt-dlp (`yt-dlp/yt-dlp`) updates through `api.github.com` at most once a day (can be turned off in Settings), and downloads the new Kovu installer from `github.com` and `release-assets.githubusercontent.com` when you tap Update (Android).
+- GitHub: checks for Kovu (`BuiKent/Kovu-Releases`) updates through `api.github.com` at most once a day (can be turned off in Settings), downloads the new Kovu installer from `github.com` and `release-assets.githubusercontent.com` when you tap Update (Android), and downloads a new yt-dlp (`yt-dlp/yt-dlp`) only when you tap Update under yt-dlp.
 - Kovu sends no personal information, video list or watch history to anyone.
 
 ### App permissions (Android)
