@@ -1,6 +1,6 @@
 # Quyền riêng tư / Privacy
 
-Cập nhật 16/12/2026 · Updated 16 Dec 2026
+Cập nhật 17/12/2026 · Updated 17 Dec 2026
 
 [Tiếng Việt](#tiếng-việt) · [English](#english)
 
@@ -11,6 +11,8 @@ Kovu không có máy chủ riêng, không cần tài khoản, không có quảng
 ### Dữ liệu của bạn
 
 - Video, ảnh bìa, danh mục, lịch sử xem, chỗ đang xem dở và cài đặt chỉ lưu trên máy này.
+- Video xem online: Kovu lưu tên, ảnh bìa, link và chỗ đang xem trên máy này. Xóa khỏi danh sách là mất.
+- Video đã tải không hiện trong thư viện ảnh của máy, trừ khi bạn bật trong Cài đặt. Khi bật, app khác có quyền xem ảnh và video sẽ thấy được.
 - Gỡ app là mất hết dữ liệu trên. Video đã lưu vào Thư viện ảnh vẫn còn.
 - Đăng nhập ở tab Facebook: phiên đăng nhập nằm trong trình duyệt của app, chỉ dùng để tải video bạn xem được. Kovu không thấy và không lưu mật khẩu.
 - Link vừa sao chép: app chỉ đọc trên máy để gợi ý tải link Facebook, YouTube. Tắt được trong Cài đặt.
@@ -54,6 +56,8 @@ Kovu has no server of its own, no accounts and no ads. It collects no usage data
 ### Your data
 
 - Videos, thumbnails, categories, watch history, resume points and settings stay on this phone.
+- Videos watched online: Kovu keeps the title, thumbnail, link and resume point on this phone. Remove one from the list to delete them.
+- Downloaded videos do not appear in the phone gallery unless you turn it on in Settings. When on, other apps with photo and video access can see them.
 - Uninstalling removes all of it. Videos saved to the gallery stay.
 - Logging in on the Facebook tab: the session stays in the app's browser and is only used to download videos you can view. Kovu never sees or stores your password.
 - Copied links: read on the phone only, to suggest Facebook and YouTube links. You can turn this off in Settings.
