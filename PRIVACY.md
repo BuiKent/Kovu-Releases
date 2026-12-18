@@ -16,11 +16,12 @@ Kovu không có máy chủ riêng, không cần tài khoản, không có quảng
 - Gỡ app là mất hết dữ liệu trên. Video đã lưu vào Thư viện ảnh vẫn còn.
 - Đăng nhập ở tab Facebook: phiên đăng nhập nằm trong trình duyệt của app, chỉ dùng để tải video bạn xem được. Kovu không thấy và không lưu mật khẩu.
 - Link vừa sao chép: app chỉ đọc trên máy để gợi ý tải link Facebook, YouTube. Tắt được trong Cài đặt.
+- Sao lưu danh sách (bản Android): tệp gồm link, tên, mô tả, danh mục, yêu thích và chỗ đang xem, lưu ở chỗ bạn chọn. Kovu không gửi tệp đi đâu; ai có tệp thì đọc được danh sách.
 
 ### Kovu kết nối tới đâu
 
 - Facebook: khi bạn tải hoặc xem online video Facebook, xem bình luận hoặc dùng tab Facebook.
-- YouTube (Google): chỉ khi bạn tải hoặc xem online link YouTube (bản Android).
+- YouTube (Google): chỉ khi bạn tải hoặc xem online link YouTube (cả phụ đề, ảnh bìa và tên video hiện lúc chờ), hoặc khôi phục danh sách có video YouTube (lấy ảnh bìa) (bản Android).
 - GitHub: kiểm bản mới của Kovu (`BuiKent/Kovu-Releases`) qua `api.github.com`, tối đa mỗi ngày một lần (tắt được trong Cài đặt); tải bản cài Kovu mới từ `github.com` và `release-assets.githubusercontent.com` khi bạn bấm Cập nhật (bản Android); tải bộ tải yt-dlp mới (`yt-dlp/yt-dlp`) chỉ khi bạn bấm Cập nhật ở mục yt-dlp.
 - Kovu không gửi thông tin cá nhân, danh sách video hay lịch sử xem cho ai.
 
@@ -61,11 +62,12 @@ Kovu has no server of its own, no accounts and no ads. It collects no usage data
 - Uninstalling removes all of it. Videos saved to the gallery stay.
 - Logging in on the Facebook tab: the session stays in the app's browser and is only used to download videos you can view. Kovu never sees or stores your password.
 - Copied links: read on the phone only, to suggest Facebook and YouTube links. You can turn this off in Settings.
+- List backup (Android): the file holds links, titles, descriptions, categories, favorites and resume points, and is saved where you choose. Kovu never sends it anywhere; anyone with the file can read the list.
 
 ### Where Kovu connects
 
 - Facebook: when you download or stream a Facebook video, open comments or use the Facebook tab.
-- YouTube (Google): only when you download or stream a YouTube link (Android).
+- YouTube (Google): only when you download or stream a YouTube link (including subtitles, and the thumbnail and title shown while loading), or restore a list with YouTube videos (to fetch thumbnails) (Android).
 - GitHub: checks for Kovu (`BuiKent/Kovu-Releases`) updates through `api.github.com` at most once a day (can be turned off in Settings), downloads the new Kovu installer from `github.com` and `release-assets.githubusercontent.com` when you tap Update (Android), and downloads a new yt-dlp (`yt-dlp/yt-dlp`) only when you tap Update under yt-dlp.
 - Kovu sends no personal information, video list or watch history to anyone.
 
