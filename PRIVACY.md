@@ -1,6 +1,6 @@
 # Quyền riêng tư / Privacy
 
-Cập nhật 17/12/2026 · Updated 17 Dec 2026
+Cập nhật 25/12/2026 · Updated 25 Dec 2026
 
 [Tiếng Việt](#tiếng-việt) · [English](#english)
 
