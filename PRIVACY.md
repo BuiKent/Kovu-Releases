@@ -1,6 +1,6 @@
 # Quyền riêng tư / Privacy
 
-Cập nhật 25/12/2026 · Updated 25 Dec 2026
+Cập nhật 27/12/2026 · Updated 27 Dec 2026
 
 [Tiếng Việt](#tiếng-việt) · [English](#english)
 
@@ -18,6 +18,7 @@ Favi không có máy chủ riêng, không cần tài khoản, không có quảng
 - Đăng nhập ở tab Facebook: phiên đăng nhập nằm trong trình duyệt của app, chỉ dùng để tải video bạn xem được. Favi không thấy và không lưu mật khẩu.
 - Link vừa sao chép: app chỉ đọc trên máy để gợi ý tải link Facebook, YouTube. Tắt được trong Cài đặt.
 - Sao lưu danh sách (bản Android): tệp gồm link, tên, mô tả, danh mục, yêu thích và chỗ đang xem, lưu ở chỗ bạn chọn. Favi không gửi tệp đi đâu; ai có tệp thì đọc được danh sách.
+- Chia sẻ bằng mã QR: mã QR chỉ chứa link video hoặc tên danh mục, được tạo và đọc ngay trên máy, không gửi qua máy chủ nào.
 
 ### Favi kết nối tới đâu
 
@@ -39,9 +40,10 @@ Favi không có máy chủ riêng, không cần tài khoản, không có quảng
 | Bong bóng tải | `FOREGROUND_SERVICE_SPECIAL_USE` | Giữ bong bóng tải trên màn hình |
 | Giữ máy thức | `WAKE_LOCK` | Màn hình sáng khi đang phát, máy không ngủ giữa lượt tải |
 | Cài bản cập nhật | `REQUEST_INSTALL_PACKAGES` | Mở màn cài bản Favi mới đã tải. Android vẫn hỏi bạn trước khi cài |
+| Máy ảnh | `CAMERA` | Quét mã QR video hoặc danh sách từ máy khác. Chỉ hỏi khi bạn bấm quét |
 | Quyền nội bộ | `DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION` | Android tự thêm, để app khác không gửi lệnh vào Favi |
 
-Favi không xin quyền danh bạ, vị trí, camera, micro hay toàn bộ bộ nhớ.
+Favi không xin quyền danh bạ, vị trí, micro hay toàn bộ bộ nhớ.
 
 ### Video bạn tải
 
@@ -65,6 +67,7 @@ Favi has no server of its own, no accounts and no ads. It collects no usage data
 - Logging in on the Facebook tab: the session stays in the app's browser and is only used to download videos you can view. Favi never sees or stores your password.
 - Copied links: read on the phone only, to suggest Facebook and YouTube links. You can turn this off in Settings.
 - List backup (Android): the file holds links, titles, descriptions, categories, favorites and resume points, and is saved where you choose. Favi never sends it anywhere; anyone with the file can read the list.
+- QR code sharing: QR codes only hold video links or category names and are generated and read locally on the phone, with no server involved.
 
 ### Where Favi connects
 
@@ -86,9 +89,10 @@ Favi has no server of its own, no accounts and no ads. It collects no usage data
 | Download bubble | `FOREGROUND_SERVICE_SPECIAL_USE` | Keep the download bubble on screen |
 | Keep awake | `WAKE_LOCK` | Screen stays on while playing; the phone stays awake during a download |
 | Install updates | `REQUEST_INSTALL_PACKAGES` | Open the installer for a downloaded Favi update. Android still asks you first |
+| Camera | `CAMERA` | Scan QR codes for videos or lists from another phone. Only asked when you tap scan |
 | Internal permission | `DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION` | Added by Android so other apps cannot send commands to Favi |
 
-Favi does not ask for contacts, location, camera, microphone or full storage access.
+Favi does not ask for contacts, location, microphone or full storage access.
 
 ### Videos you save
 
