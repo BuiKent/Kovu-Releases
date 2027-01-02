@@ -1,6 +1,6 @@
 # Quyền riêng tư / Privacy
 
-Cập nhật 27/12/2026 · Updated 27 Dec 2026
+Cập nhật 02/01/2027 · Updated 2 Jan 2027
 
 [Tiếng Việt](#tiếng-việt) · [English](#english)
 
@@ -12,7 +12,7 @@ Favi không có máy chủ riêng, không cần tài khoản, không có quảng
 
 - Video, ảnh bìa, danh mục, lịch sử xem, chỗ đang xem dở và cài đặt chỉ lưu trên máy này.
 - Video xem online: Favi lưu tên, ảnh bìa, link và chỗ đang xem trên máy này. Xóa khỏi danh sách là mất.
-- Để mở lại không phải tải lại: phần video online vừa xem (tối đa 300 MB) và link phát (tối đa 12 giờ) được giữ tạm trong bộ nhớ đệm của app. Xóa bộ nhớ đệm ở cài đặt của máy là mất.
+- Để mở lại không phải tải lại: phần video online vừa xem (mặc định 300 MB, chỉnh được tới 2 GB trong Cài đặt) và link phát (tối đa 12 giờ) được giữ tạm trong bộ nhớ đệm của app. Xóa bộ nhớ đệm ở Cài đặt của app hoặc cài đặt của máy là mất.
 - Video đã tải không hiện trong thư viện ảnh của máy, trừ khi bạn bật trong Cài đặt. Khi bật, app khác có quyền xem ảnh và video sẽ thấy được.
 - Gỡ app là mất hết dữ liệu trên. Video đã lưu vào Thư viện ảnh vẫn còn.
 - Đăng nhập ở tab Facebook: phiên đăng nhập nằm trong trình duyệt của app, chỉ dùng để tải video bạn xem được. Favi không thấy và không lưu mật khẩu.
@@ -24,7 +24,7 @@ Favi không có máy chủ riêng, không cần tài khoản, không có quảng
 
 - Facebook: khi bạn tải hoặc xem online video Facebook, xem bình luận hoặc dùng tab Facebook.
 - YouTube (Google): chỉ khi bạn tải hoặc xem online link YouTube (cả phụ đề, ảnh bìa và tên video hiện lúc chờ), hoặc khôi phục danh sách có video YouTube (lấy ảnh bìa) (bản Android).
-- GitHub: kiểm bản mới của Favi (`BuiKent/Kovu-Releases`) qua `api.github.com`, tối đa mỗi ngày một lần (tắt được trong Cài đặt); tải bản cài Favi mới từ `github.com` và `release-assets.githubusercontent.com` khi bạn bấm Cập nhật (bản Android); tải bộ tải yt-dlp mới (`yt-dlp/yt-dlp`) chỉ khi bạn bấm Cập nhật ở mục yt-dlp.
+- GitHub: kiểm bản mới của Favi (`BuiKent/Kovu-Releases`) qua `api.github.com`, tối đa mỗi ngày một lần (tắt được trong Cài đặt); tải bản cài Favi mới từ `github.com` và `release-assets.githubusercontent.com` khi bạn bấm Cập nhật (bản Android). Bộ tải yt-dlp nằm sẵn trong app, chỉ đổi theo bản Favi mới.
 - Favi không gửi thông tin cá nhân, danh sách video hay lịch sử xem cho ai.
 
 ### Quyền ứng dụng (Android)
@@ -61,7 +61,7 @@ Favi has no server of its own, no accounts and no ads. It collects no usage data
 
 - Videos, thumbnails, categories, watch history, resume points and settings stay on this phone.
 - Videos watched online: Favi keeps the title, thumbnail, link and resume point on this phone. Remove one from the list to delete them.
-- So reopening is instant, recently streamed video (up to 300 MB) and its playback link (up to 12 hours) are kept in the app cache. Clearing the app cache in phone settings removes them.
+- So reopening is instant, recently streamed video (300 MB default, configurable up to 2 GB in Settings) and its playback link (up to 12 hours) are kept in the app cache. Clearing cache in app or phone settings removes them.
 - Downloaded videos do not appear in the phone gallery unless you turn it on in Settings. When on, other apps with photo and video access can see them.
 - Uninstalling removes all of it. Videos saved to the gallery stay.
 - Logging in on the Facebook tab: the session stays in the app's browser and is only used to download videos you can view. Favi never sees or stores your password.
@@ -73,7 +73,7 @@ Favi has no server of its own, no accounts and no ads. It collects no usage data
 
 - Facebook: when you download or stream a Facebook video, open comments or use the Facebook tab.
 - YouTube (Google): only when you download or stream a YouTube link (including subtitles, and the thumbnail and title shown while loading), or restore a list with YouTube videos (to fetch thumbnails) (Android).
-- GitHub: checks for Favi (`BuiKent/Kovu-Releases`) updates through `api.github.com` at most once a day (can be turned off in Settings), downloads the new Favi installer from `github.com` and `release-assets.githubusercontent.com` when you tap Update (Android), and downloads a new yt-dlp (`yt-dlp/yt-dlp`) only when you tap Update under yt-dlp.
+- GitHub: checks for Favi (`BuiKent/Kovu-Releases`) updates through `api.github.com` at most once a day (can be turned off in Settings), and downloads the new Favi installer from `github.com` and `release-assets.githubusercontent.com` when you tap Update (Android). The yt-dlp downloader is part of the app and only changes with a new Favi version.
 - Favi sends no personal information, video list or watch history to anyone.
 
 ### App permissions (Android)
